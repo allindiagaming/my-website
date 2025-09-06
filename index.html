@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aurora — Modern Portfolio</title>
+  <meta name="description" content="A modern, accessible portfolio template — responsive, dark-mode enabled, animated." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Aurora - Home">
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+          <circle cx="12" cy="12" r="10" fill="url(#g)"></circle>
+          <path d="M8 12c0-2 2-4 4-4" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand">Aurora</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn ghost" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+        <button id="menu-toggle" class="btn burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="burger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>Zain — UI Engineer</h1>
+          <p class="lead">I design delightful, accessible interfaces and craft performant front-end experiences for web and mobile. I specialize in React, animation, and robust CSS architecture.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#work">See my work</a>
+            <a class="btn ghost" href="#contact">Hire me</a>
+          </div>
+
+          <ul class="stats" aria-hidden="true">
+            <li><strong>8+</strong> years</li>
+            <li><strong>100+</strong> projects</li>
+            <li><strong>30k+</strong> npm installs</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="device">
+            <div class="screen">
+              <svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" class="screenshot">
+                <defs>
+                  <linearGradient id="sg" x1="0" x2="1">
+                    <stop offset="0" stop-color="#7c5cff"></stop>
+                    <stop offset="1" stop-color="#00d4ff"></stop>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="360" rx="18" fill="#0f1724"></rect>
+                <g transform="translate(24,28)">
+                  <rect width="552" height="304" rx="12" fill="rgba(255,255,255,0.03)"></rect>
+                  <text x="24" y="48" fill="#fff" font-family="Inter, system-ui" font-size="20">Project — Aurora Dashboard</text>
+                  <rect x="24" y="72" width="160" height="12" rx="6" fill="url(#sg)"></rect>
+                  <rect x="24" y="96" width="488" height="10" rx="5" fill="#1f2937"></rect>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="container services">
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">Design & development that scales — from prototypes to product.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>UI Design</h3>
+          <p>Design systems, high-fidelity prototypes, and accessible components that scale across platforms.</p>
+          <a class="card-link" href="#work">View projects →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⚛️</div>
+          <h3>Front-end Engineering</h3>
+          <p>React, Vite, TypeScript, SSR patterns, state management and performance optimization.</p>
+          <a class="card-link" href="#work">Tech examples →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🚀</div>
+          <h3>Optimization</h3>
+          <p>Bundle optimization, lazy-loading, accessibility audits, Lighthouse tuning & CI integration.</p>
+          <a class="card-link" href="#contact">Let’s optimize →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="container work">
+      <h2 class="section-title">Selected Work</h2>
+      <p class="section-sub">A cross-section of recent projects — UI, design systems, and product features.</p>
+
+      <div class="masonry">
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5f2f6d21" alt="Dashboard screenshot thumbnail">
+          <div class="wc-body">
+            <h3>Aurora Dashboard</h3>
+            <p>Design system & component library for analytics dashboard with realtime charts.</p>
+            <div class="tags"><span>React</span><span>Design System</span></div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=cc53b6" alt="Mobile app screenshot">
+          <div class="wc-body">
+            <h3>Pulse Mobile</h3>
+            <p>Mobile-first UI kit, accessible navigation and micro-interactions.</p>
+            <div class="tags"><span>Mobile</span><span>Accessibility</span></div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f5f8b" alt="Code on laptop">
+          <div class="wc-body">
+            <h3>Component Library</h3>
+            <p>Reusable, documented components with Storybook & unit tests.</p>
+            <div class="tags"><span>Typescript</span><span>Storybook</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about">
+      <div class="about-grid">
+        <div>
+          <h2 class="section-title">About me</h2>
+          <p>I’m a front-end engineer based in Bangalore. I build accessible interfaces, strong design systems and fast user experiences. I love animation, developer ergonomics, and mentoring teams.</p>
+          <ul class="list">
+            <li><strong>Expertise:</strong> React, TypeScript, CSS Architecture, Accessibility</li>
+            <li><strong>Open-source:</strong> Contributor to multiple UI libs</li>
+            <li><strong>Interests:</strong> Motion design, performance, teaching</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Skills</h3>
+          <div class="skill-grid">
+            <div class="skill"><span>React</span><progress max="100" value="92"></progress></div>
+            <div class="skill"><span>TypeScript</span><progress max="100" value="88"></progress></div>
+            <div class="skill"><span>HTML &amp; CSS</span><progress max="100" value="96"></progress></div>
+            <div class="skill"><span>Accessibility</span><progress max="100" value="85"></progress></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container contact">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-sub">Open to freelance contracts, contract-to-hire, and interesting side-projects.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Your full name" />
+          <span class="error" id="err-name" aria-live="polite"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          <span class="error" id="err-email" aria-live="polite"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Tell me about your project"></textarea>
+          <span class="error" id="err-message" aria-live="polite"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send message</button>
+          <button type="button" id="mailto-btn" class="btn ghost" title="Open email client">Open email client</button>
+        </div>
+
+        <div id="form-feedback" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Aurora — Built with care. <span class="muted">Made accessible.</span></p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
